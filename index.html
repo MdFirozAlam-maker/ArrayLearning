@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Array</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+    <h1 class="main-heading">Learn Arrays - Simple Guide</h1>
+    <h2>What is an Array?</h2>
+    <p>An array is like a list that can store multiple values.Think of it as a row of boxes where each box holds one item.</p>
+
+
+    <div class="example">
+        <div>//Creating an array of fruits</div>
+        <div>let fruits = ["apple", "banana", "orange"];</div>
+    </div>
+
+
+    <h2 class="second-heading">How to Use Arrays</h2>
+    <p class="points">1. Create an Array</p>
+    <div>Use square brackets [] and put values inside, separated by commas.</div>
+
+
+    <div class="example">
+        <div>//Empty array</div>
+        <div>let emptyArray = [];</div><br>
+        <div>//Array with numbers</div>
+        <div>let numbers = [1,2,3,4,5];</div><br>
+        <div>//Array with words</div>
+        <div>let colors  =  ["red", "blue", "green"];</div>
+    </div>
+
+
+
+    <p class="points">2. Get Items from Array</p>
+    <div>Each item has a position number (index). The first item is at position 0.</div>
+
+
+    <div class="example">
+        <div>let fruits = ["apple", "banana", "orange"];</div><br><br>
+        <div>fruits[0] // "apple" (first item)</div>
+        <div>fruits[1] // "banana" (second item)</div>
+        <div>fruits[2] // "orange" (third item)</div>
+    </div>
+
+
+
+    <p class="points">3. Change Items in Array</p>
+
+    <div class="example">
+        <div>let fruits = ["apple", "banana", "orange"];</div><br><br>
+        <div>// Change the first item</div>
+        <div>fruits[0] = "grape";</div>
+        <div>// Now fruits is ["grape", "banana", "orange"]</div>
+    </div>
+
+
+
+    <p class="points">4. Add Items to Array</p>
+    <div>Use .push() to add to the end of the array.</div>
+
+    <div class="example">
+        <div>let fruits = ["apple", "banana"];</div><br><br>
+        <div>fruits.push("orange");</div>
+        <div>// Now fruits is ["apple", "banana", "orange"]</div>
+    </div>
+
+
+
+
+    <p class="points">5. Remove Items from Array</p>
+    <div>Use .pop() to remove the last item.</div>
+
+    <div class="example">
+        <div>let fruits = ["apple", "banana", "orange"];</div><br><br>
+        <div>fruits.pop();</div>
+        <div>// Now fruits is ["apple", "banana"]</div>
+    </div>
+
+
+
+    <p class="points">6. Check Array Length</p>
+    <div>Use .length to see how many items are in the array</div>
+
+    <div class="example">
+        <div>let fruits = ["apple", "banana", "orange"];</div><br><br>
+        <div>fruits.length // 3 (there are 3 items)</div>
+    </div>
+
+
+
+<div class="practice-set">
+<div class="practice-content">
+    <h2>Practice Questions</h2>
+    <p>Question 1: Create an Array</p>
+    <p>Create an array called 'animals' with three animal names.</p>
+    <input type="text" id="q1" placeholder="let animals = ['cat','dog','cat'];" class="full-input">
+    <button class="btn" onclick="checkAnswer(1)">Check Answer</button>
+    <div class="ans" id="result1"></div>
+
+
+    <p>Question 2: Get Array Item</p>
+    <p>If numbers = [10, 20, 30], what is numbers[1]?</p>
+    <input type="number" id="q2" placeholder="Type your answer" class="full-input">
+    <button class="btn" onclick="checkAnswer(2)">Check Answer</button>
+    <div class="ans" id="result2">Correct! numbers[1] is 20 (remember: counting starts at 0).</div>
+
+
+
+    <p>Question 3: Add to Array</p>
+    <p>How do you add "mango" to the end of the fruits array?</p>
+    <input type="text" id="q3" placeholder="Type your answer" class="full-input">
+    <button class="btn" onclick="checkAnswer(3)">Check Answer</button>
+    <div class="ans" id="result3"></div>
+
+
+
+    <p>Question 4: Array Length</p>
+    <p>If colors = ["red", "blue"], what is colors.length?</p>
+    <input type="number" id="q4" placeholder="Type your answer" class="full-input">
+    <button class="btn" onclick="checkAnswer(4)">Check Answer</button>
+    <div class="ans" id="result4">Correct! There are 2 items in the colors array.</div>
+
+
+</div>
+
+
+</div>
+
+
+   </div>
+
+
+
+
+  </div>
+
+
+</body>
+</html>
